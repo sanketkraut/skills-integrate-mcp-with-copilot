@@ -39,6 +39,68 @@
         </form>
         <div id="message" class="hidden"></div>
       </section>
+
+      <section id="clubs-container">
+        <h3>Find a Club</h3>
+        <div id="clubs-list">
+          <p>Loading clubs...</p>
+        </div>
+      </section>
+
+      <section id="club-account-container">
+        <h3>School Account</h3>
+        <form id="login-form">
+          <div class="form-group">
+            <label for="login-email">School email:</label>
+            <input type="email" id="login-email" required autocomplete="username" />
+          </div>
+          <div class="form-group">
+            <label for="login-password">Password:</label>
+            <input type="password" id="login-password" required autocomplete="current-password" />
+          </div>
+          <button type="submit">Sign In</button>
+          <button type="button" id="logout-button" class="hidden">Sign Out</button>
+        </form>
+        <div id="club-message" class="hidden"></div>
+        <p id="account-status">Sign in to request club membership or manage clubs.</p>
+      </section>
+
+      <section id="club-management" class="hidden">
+        <h3>Club Management</h3>
+        <form id="create-club-form" class="hidden">
+          <h4>Create a club</h4>
+          <div class="form-group">
+            <label for="club-name">Club name:</label>
+            <input id="club-name" required />
+          </div>
+          <div class="form-group">
+            <label for="club-contact">Contact:</label>
+            <input id="club-contact" required />
+          </div>
+          <div class="form-group">
+            <label for="club-category">Category:</label>
+            <input id="club-category" required />
+          </div>
+          <div class="form-group">
+            <label for="club-description">Description:</label>
+            <textarea id="club-description" required></textarea>
+          </div>
+          <div class="form-group">
+            <label for="club-schedule">Schedule:</label>
+            <input id="club-schedule" required />
+          </div>
+          <div class="form-group">
+            <label for="club-leaders">Club leader emails (comma-separated):</label>
+            <input id="club-leaders" type="email" multiple required />
+          </div>
+          <div class="form-group">
+            <label for="club-officers">Officers (comma-separated):</label>
+            <input id="club-officers" />
+          </div>
+          <button type="submit">Create Club</button>
+        </form>
+        <div id="managed-clubs-list"></div>
+      </section>
     </main>
 
     <footer>

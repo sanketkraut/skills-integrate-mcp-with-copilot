@@ -141,12 +141,18 @@ section h3 {
 }
 
 .form-group input,
-.form-group select {
+.form-group select,
+.form-group textarea {
   width: 100%;
   padding: 10px;
   border: 1px solid #ddd;
   border-radius: 4px;
   font-size: 16px;
+}
+
+.form-group textarea {
+  min-height: 80px;
+  resize: vertical;
 }
 
 button {
@@ -190,6 +196,36 @@ button:hover {
 
 .hidden {
   display: none;
+}
+
+.membership-request {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.membership-request span {
+  flex: 1;
+}
+
+.membership-request button {
+  padding: 6px 10px;
+}
+
+.managed-club h5 {
+  margin: 12px 0 5px;
+  color: #1a237e;
+}
+
+#club-message {
+  margin: 15px 0;
+  padding: 10px;
+  border-radius: 4px;
+}
+
+#account-status {
+  margin-top: 12px;
 }
 
 footer {
